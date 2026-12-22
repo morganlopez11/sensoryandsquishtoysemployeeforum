@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 16px 60px;
+    background: #f6f3fb;
+    color: #2b2433;
+    font-family: "Montserrat Alternates", sans-serif;
+}
+
+header {
+    position: relative;
+}
+
+.forum-logo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 120px;
+    height: auto;
+}
+
+#forum-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 60px 0 4px;
+    text-align: center;
+}
+
+#forum-subtitle {
+    text-align: center;
+    margin: 0 0 32px;
+    color: #7a6f86;
+}
+
+@media (max-width: 520px) {
+    #forum-title {
+        margin-top: 140px;
+    }
+}
+
+#feed {
+    max-width: 640px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.post {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px 22px;
+    box-shadow: 0 2px 10px rgba(60, 30, 90, 0.08);
+    border-top: 6px solid;
+    border-image: linear-gradient(90deg, #ff6b8b, #ffb84d, #ffe14d, #5ee38c, #4db8ff, #a77bff) 1;
+}
+
+.post-older {
+    background: #f0eef2;
+}
+
+.post-date {
+    font-size: 14px;
+    color: #7a6f86;
+    margin-bottom: 4px;
+}
+
+.post-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0 0 12px;
+}
+
+.post-body {
+    position: relative;
+    min-height: 140px;
+    background: #faf8fd;
+    border: 1px solid #e7e1ef;
+    border-radius: 12px;
+}
+
+.post-info,
+.post-instructions-text {
+    padding: 16px;
+    font-size: 17px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+.instructions-btn {
+    margin-top: 12px;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 999px;
+    background: #a77bff;
+    color: white;
+    font: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.instructions-btn:hover {
+    background: #8c5cf2;
+}
+
+.post-instructions {
+    position: absolute;
+    inset: 0;
+    background: #fff8e6;
+    border: 2px solid #ffb84d;
+    border-radius: 12px;
+    overflow-y: auto;
+    display: none;
+}
+
+.post-instructions.open {
+    display: block;
+}
+
+.instructions-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px 0;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.close-btn {
+    border: none;
+    background: none;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    color: #7a6f86;
+}
+
+.close-btn:hover {
+    color: #2b2433;
+}
+
+.post-body.showing-instructions {
+    min-height: 220px;
+}

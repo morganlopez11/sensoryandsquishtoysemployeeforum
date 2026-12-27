@@ -14,8 +14,13 @@ const posts = [
     {
         date: "2026-12-21",
         title: "Free gift + 10% off everything in store",
-        info: "Starting 12/20/2026, customers who spend $50 or more get a free gift and 10% off everything in store. This deal ends on 12/26/2026. Click instructions for more information!",
+        info: "Starting 12/20/2026, customers who spend $50 or more get a free gift and 10% off everything in store. This deal ends on 01/01/2027. Click instructions for more information!",
         instructions: "1. Ring up the customer's items as normal.\n2. Check that the total is $50 or more before tax.\n3. Select one of the free gift bags located besides the register and ring it up using the barcode on the back.\n4.Manually discount the entire order 10%.\n5. Proceed with checkout as usual."
+    },
+    {
+        date: "2026-12-27",
+        title: "Christmas Items up to 50% off",
+        info: "Starting 12/26/2027, all of our holiday themed items are up to 50% off. They have already been changed in the system, so all you need to do is scan as normal!",
     }
 ];
 

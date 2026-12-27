@@ -7,12 +7,14 @@ const posts = [
     },
     {
         date: "2026-12-13",
+        ends: "2026-12-19",
         title: "Spend $50 Holiday Promo Starts Today",
         info: "Starting 12/13/2026, customers who spend $50 or more get a free t shirt. This deal ends on 12/19/2026. Click instructions for more information!",
         instructions: "1. Ring up the customer's items as normal.\n2. Check that the total is $50 or more before tax.\n3. Ask what size they wear, and grab a logo tee in their size.\n4. Ring the barcode on the side of the pos, and manually discount the shirt 100%.\n5. Offer to bag the shirt for them, and continue the transaction as normal."
     },
     {
         date: "2026-12-21",
+        ends: "2027-01-01",
         title: "Free gift + 10% off everything in store",
         info: "Starting 12/20/2026, customers who spend $50 or more get a free gift and 10% off everything in store. This deal ends on 01/01/2027. Click instructions for more information!",
         instructions: "1. Ring up the customer's items as normal.\n2. Check that the total is $50 or more before tax.\n3. Select one of the free gift bags located besides the register and ring it up using the barcode on the back.\n4.Manually discount the entire order 10%.\n5. Proceed with checkout as usual."
@@ -20,7 +22,7 @@ const posts = [
     {
         date: "2026-12-27",
         title: "Christmas Items up to 50% off",
-        info: "Starting 12/26/2027, all of our holiday themed items are up to 50% off. They have already been changed in the system, so all you need to do is scan as normal!",
+        info: "Starting 12/26/2026, all of our holiday themed items are up to 50% off. They have already been changed in the system, so all you need to do is scan as normal!",
     }
 ];
 
@@ -33,6 +35,14 @@ function formatDate(dateString) {
         month: "long",
         day: "numeric"
     });
+}
+
+// A post turns grey the day after its "ends" date.
+// Posts with no "ends" line never turn grey.
+function hasEnded(post) {
+    if (!post.ends) return false;
+    const [year, month, day] = post.ends.split("-").map(Number);
+    return new Date() >= new Date(year, month - 1, day + 1);
 }
 
 function makePost(post) {
@@ -109,9 +119,9 @@ function showPosts() {
         .sort((a, b) => b.post.date.localeCompare(a.post.date) || b.index - a.index)
         .map(item => item.post);
 
-    sorted.forEach((post, index) => {
+    sorted.forEach(post => {
         const card = makePost(post);
-        if (index > 0) {
+        if (hasEnded(post)) {
             card.classList.add("post-older");
         }
         feed.appendChild(card);

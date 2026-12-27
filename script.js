@@ -37,8 +37,6 @@ function formatDate(dateString) {
     });
 }
 
-// A post turns grey the day after its "ends" date.
-// Posts with no "ends" line never turn grey.
 function hasEnded(post) {
     if (!post.ends) return false;
     const [year, month, day] = post.ends.split("-").map(Number);

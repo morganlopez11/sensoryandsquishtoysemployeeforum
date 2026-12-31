@@ -1,6 +1,6 @@
 const notes = [
-    "Your first note goes here.",
-    "Add another small note like this one."
+    "10% off sale ends January 1st! Free gifts continue until they are out of stock.",
+    "Happy New Year!."
 ];
 
 function showNotes() {

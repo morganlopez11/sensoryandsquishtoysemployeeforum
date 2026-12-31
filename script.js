@@ -29,7 +29,7 @@ const posts = [
         title: "Buy 1 Get 1 15% off Silver, Gold, and Blue Items.",
         info: "For New Years we are doing a special sale! Buy One get One 15% off silver, gold, and blue items in store. This does not apply to the educational section, such as learning resources products. This deal is active from New years day, until January 5th.",
         instructions: "As you are scanning products, keep in mind how many silver, gold, and blue items there are. If there are 2, take 15% off the second item (not the entire order, just the one item.) If there are 4, do the same thing twice. This deal can be used a maximum of 3 times.",
-    }
+    },
 ];
 
 function formatDate(dateString) {

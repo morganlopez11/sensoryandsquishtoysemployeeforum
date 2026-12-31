@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
+    <script src="notes.js" defer></script>
 </head>
 <body>
     <header>
@@ -16,6 +17,12 @@
         <h1 id="forum-title">Employee Forum</h1>
         <p id="forum-subtitle">Newest updates are always at the top.</p>
     </header>
-    <main id="feed" aria-label="Forum posts"></main>
+    <div id="layout">
+        <aside id="sticky-note" aria-label="Notes">
+            <h2>Notes</h2>
+            <ul id="notes-list"></ul>
+        </aside>
+        <main id="feed" aria-label="Forum posts"></main>
+    </div>
 </body>
 </html>
